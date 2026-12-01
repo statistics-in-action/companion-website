@@ -1,0 +1,7 @@
+Applied project rubric (100 points)
+Question and design: 15
+Data and visualization: 20
+Method and assumptions: 20
+Results and uncertainty: 25
+Interpretation and limitations: 20
+See instructor center for full-credit criteria.
