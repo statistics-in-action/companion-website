@@ -1,19 +1,81 @@
-# Statistics in Action — Phase 8
-Open index.html locally or upload the contents of this folder to a GitHub repository. No build command required. Includes 20 chapter hubs with 20 parameter experiments, 20 conceptual checks and 20 reflection prompts, plus two Phase 1 demonstrations. All scenarios are original or fictional. No manuscript or restricted files included. Publisher approval and purchase verification remain pending; do not deploy restricted materials. Local reflections are not submitted to instructors.
 
-Phase 3: data.html provides a local, independently simulated wellness data explorer. Original workbook excluded. No authentication or deployment yet.
+# Statistics in Action
 
-Phase 4: nine original discovery labs on lab.html. No external dependencies. Browser interaction and accessibility testing remain pending.
+### Learning Statistics with R, JASP, and Excel for the Social and Health Sciences
 
-Phase 5: software.html contains ten original interactive comparison lessons. Browser calculations are simulations; no external software is executed. Publisher approval and browser QA remain pending.
+**Abraham Ayebo, PhD**  
+University of Minnesota Rochester  
+Kendall Hunt Publishing Company
 
-## Phase 6
-Open decision.html for the guided selector, 21 scenario questions and searchable method reference. Educational candidate recommendations only; no automatic assumption validation.
+---
 
-## Phase 7
-Research Reading Room: 20 Appendix C citations, DOI links, original prompts, conceptual feedback, search and local notes export. DOI destinations and browser interactions require live verification.
+## About This Project
 
-## Phase 8
-Student center, public instructor center, self-reported chapter completion, local quiz history and progress export. Practice quiz reuses existing chapter questions. Local storage is browser/origin dependent; use a local HTTP server for reliable cross-page storage. No login or instructor reporting.
+Welcome to the digital companion for *Statistics in Action*, a textbook designed to promote statistical literacy, computational proficiency, critical thinking, and evidence-based reasoning in the social and health sciences.
 
-Phase 9: knowledge.html adds a local searchable index. References transcribed from supplied References(3).docx; not independently verified or chapter-tagged. Search indexes curated entries, not full text.
+This companion website extends the textbook through interactive learning experiences, authentic research investigations, computational tutorials, and applied statistical resources.
+
+## Development Preview
+
+This project is currently being shared for scholarly review and constructive feedback. Content and interactive activities are subject to revision before the official website launch.
+
+## Learning Resources
+
+- **Chapter Learning Hubs:** Resources aligned with all 20 textbook chapters.
+- **Interactive Statistical Laboratory:** Statistical simulations and discovery-based learning activities.
+- **Student Wellness Data Explorer:** Interactive analysis of simulated student wellness data.
+- **Software Learning Center:** Statistical workflows using R, JASP, and Excel.
+- **Statistical Test Selector:** Guided selection of appropriate statistical methods.
+- **Research Articles in Action:** Investigations connecting statistical concepts to authentic scholarly research.
+- **Student Learning Center:** Study guides, practice quizzes, and applied projects.
+- **Instructor Teaching Center:** Teaching strategies, classroom activities, and assessment resources.
+- **My Learning Dashboard:** Personal learning progress and self-assessment.
+- **Statistics Knowledge Center:** Searchable statistical concepts, formulas, software commands, and scholarly references.
+
+## Preview the Website
+
+The website has not yet been officially deployed.
+
+To explore the development version:
+
+1. Click the green **Code** button.
+2. Select **Download ZIP**.
+3. Extract the downloaded folder.
+4. Open `index.html` in a web browser.
+
+For reliable cross-page progress tracking, serve the extracted folder through a local HTTP server.
+
+## Scholarly Feedback
+
+Feedback from educators, researchers, and students is welcome, particularly regarding:
+
+- Statistical accuracy and interpretation
+- Pedagogical effectiveness
+- Interactive learning activities
+- Software tutorials
+- Accessibility and usability
+- Applications in the social and health sciences
+
+Please submit suggestions through the GitHub Issues tab or contact the author directly.
+
+## Author
+
+Abraham Ayebo, PhD  
+Associate Professor  
+University of Minnesota Rochester
+
+## Contact
+
+statistics.in.action12@gmail.com
+
+## Copyright and Permissions
+
+This repository contains supplementary educational resources developed for Statistics in Action.
+
+The textbook is published by Kendall Hunt Publishing Company. Third-party materials remain subject to their respective copyright and licensing requirements.
+
+Public access to this repository does not constitute an open-source license or grant permission to redistribute copyrighted materials.
+
+## Project Status
+
+Development preview — scholarly review and quality assurance in progress. Official website deployment is pending.
