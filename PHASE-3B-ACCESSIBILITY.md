@@ -1,0 +1,5 @@
+# Phase 3B.6 — Responsive and accessibility review
+
+WCAG 2.2 AA is a target, not a certification. Added keyboard-focus styling, focusable main landmarks, keyboard-scrollable static table wrappers, reduced-motion preference handling, larger slider/button/select targets, and narrow-screen padding. Existing statistical JavaScript was not modified. Static form controls were inspected for label associations before editing. Missing image alt attributes were assigned empty alt only where encountered; meaningful image descriptions still require manual review.
+
+Browser checks: all 41 HTML pages loaded with local CSS and JavaScript embedded in Chromium at 320, 768 and 1440 CSS pixels (123 page-width combinations). The test checked document horizontal overflow, runtime errors, slider endpoints and visible NaN text; no issues were printed. This is not exhaustive interaction or accessibility testing. JavaScript syntax checks passed. Real hosting, physical devices, screen readers, keyboard traversal, contrast across all states, dynamic table accessibility, and manual WCAG review remain pending. No deployment or GitHub changes.

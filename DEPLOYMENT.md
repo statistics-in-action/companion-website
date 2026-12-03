@@ -1,10 +1,7 @@
-# Deployment checklist
+# Release handoff — review preview
 
-1. Obtain publisher approval for the public companion, cover and references; confirm ISBNs.
-2. Create a repository in the dedicated GitHub account, suggested name statistics-in-action. Upload the contents of this folder (index.html at repository root, assets folder intact). Commit to main. No tokens.
-3. In Cloudflare Workers & Pages create a Pages project using Git integration. Authorize only the intended repository. Select main, framework preset None, build command blank, build output directory / (repository root). Deploy.
-4. Open the assigned pages.dev URL. Verify all navigation and activities on desktop and mobile. The proposed statisticsinaction.pages.dev name is not reserved.
-5. robots.txt currently discourages indexing during review; it does not provide access control. Use a private preview or Cloudflare Access if confidentiality is required. After approval change Disallow: / to Allow: / and set absolute social image URLs and canonical URLs for the actual domain.
-6. Never upload restricted instructor resources to the public repository. Future changes: commit to main for automatic deployment.
-
-Local preview: run python -m http.server 8000 from this folder, then open http://localhost:8000.
+1. Review the site locally using `python -m http.server 8000` and open http://localhost:8000.
+2. Before public upload, resolve the release gates in PHASE-2I.md, including publisher cover approval, dataset redistribution and publication references.
+3. Use the existing `statistics.in.action/companion-website` repository. Upload the extracted website contents at the repository root, not the enclosing folder. Keep assets and data folders intact. Commit to main. Do not upload the instructor ZIP or its contents. No tokens are needed.
+4. Do not deploy to Cloudflare until authorized. If later approved, use Git integration, main branch, framework preset None, blank build command, output directory / .
+5. robots.txt discourages indexing but does not restrict access. A public GitHub repository exposes all committed files.

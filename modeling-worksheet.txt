@@ -1,0 +1,62 @@
+REGRESSION AND MODELING LABORATORY
+Hypothetical educational data
+
+1. Correlation and noise
+Study hours and a hypothetical assessment score.
+Does greater noise change the strength of association?
+
+2. Least squares
+Predict a symptom score from age (scaled units).
+Find the slope minimizing squared residuals with intercept fixed at 10.
+
+3. Influential observations
+A distant observation is added to a clinical dataset.
+Compare the fitted slope with and without the added point.
+
+4. Nonlinearity
+A curved dose-response relationship is approximated by a line.
+What pattern appears in residuals as curvature increases?
+
+5. Heteroscedasticity
+Measurement variability increases with predictor level.
+Does the residual spread remain constant?
+
+6. Confounding
+Age and exposure are associated; both may predict an outcome.
+Compare crude and adjusted exposure slopes.
+
+7. Simpson’s paradox
+Two hypothetical clinics have different patient mixes.
+Compare pooled and within-clinic slopes.
+
+8. Multicollinearity
+Two clinical predictors share information.
+How does VIF change as predictors become more alike?
+
+9. Multiple regression
+Predict a score from two clinical measurements.
+Compare the marginal and adjusted first-predictor slopes.
+
+10. Interaction effects
+Treatment response varies with baseline severity.
+How does the treatment contrast change with severity?
+
+11. Logistic probability
+A hypothetical binary outcome is modeled using a logit link.
+Is the probability change constant across predictor values?
+
+12. Classification thresholds
+Use fixed illustrative risk scores and binary labels.
+How do sensitivity and specificity change?
+
+13. ROC and AUC
+Compare scores with varying separation between outcome groups.
+What happens to ranking discrimination as separation grows?
+
+14. Overfitting and validation
+Fit polynomial models to fixed training observations and evaluate on a separate grid.
+Compare training and validation error.
+
+15. Calibration
+Compare predicted risks with observed event fractions in five hypothetical groups.
+Does a good ranking guarantee calibration?

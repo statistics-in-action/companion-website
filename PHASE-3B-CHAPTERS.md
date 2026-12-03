@@ -1,0 +1,3 @@
+# Phase 3B.3 — Chapter learning hubs
+
+20 chapters redesigned with two original companion learning objectives each, four stage anchors, and grouped resource cards. Existing interactive controls, configuration, reading guidance, questions and reflection retained. Fixed literal navigation placeholders on all pages with the shared navigation. Added modeling links to chapters 15–17. Static checks passed for all 20 chapter pages, preserved resource links and target anchors. No native browser, mobile or accessibility execution in this pass; objectives are companion objectives, not verified against final textbook proofs. No deployment.

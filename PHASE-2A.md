@@ -1,0 +1,4 @@
+# Phase 2A development preview
+Baseline: 20 chapter demonstrations, 9 discovery labs, 2 standalone labs. Added 20 guided investigations (51 total). Existing resources retained. New chapter links cover chapters 5–20; chapters 1–4 retain existing activities. Each new investigation has controls, graph, numerical or conceptual result, prediction, question, explanation and software connection. Software connections are short references, not full tutorials; those belong to Phase 2B. Examples are fictional or theoretical. Public self-checks are not secure instructor-only solutions.
+
+Validation: JavaScript syntax check passed. Chromium local-file navigation was blocked by administrator policy; browser interaction and responsive rendering remain unverified. This is not a full statistical peer review, accessibility audit or cross-browser certification. No deployment or GitHub changes made.

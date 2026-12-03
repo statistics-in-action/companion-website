@@ -1,0 +1,159 @@
+CHAPTER 1: INTERHEART
+Yusuf, S., Hawken, S., Ôunpuu, S., et al. (2004). Effect of potentially modifiable risk factors associated with myocardial infarction in 52 countries (the INTERHEART study): Case-control study. The Lancet, 364(9438), 937–952.
+https://doi.org/10.1016/S0140-6736(04)17018-9
+Evidence extraction: Define the target population, sampling units and outcome. Explain why the sampled case fraction is not population incidence.
+Transfer exercise (hypothetical): Suppose exposure occurs in 60 of 100 cases and 30 of 100 controls. Compute the exposure odds ratio.
+Validity check: Selection of controls and recall of exposure may affect validity.
+Report design, actual estimate and uncertainty, interpretation, limitation; cite page/table. Mark unavailable evidence.
+
+CHAPTER 2: Workplace wellness
+Song, Z., & Baicker, K. (2019). Effect of a workplace wellness program on employee health and economic outcomes: A randomized clinical trial. JAMA, 321(15), 1491–1501.
+https://doi.org/10.1001/jama.2019.3307
+Evidence extraction: Identify the allocation unit, outcome unit and whether the analysis accounts for clustering.
+Transfer exercise (hypothetical): In a hypothetical trial with 20 employees per site and intraclass correlation 0.05, compute the design effect.
+Validity check: Random allocation supports causal inference only under appropriate design and analysis; check attrition.
+Report design, actual estimate and uncertainty, interpretation, limitation; cite page/table. Mark unavailable evidence.
+
+CHAPTER 3: Global BMI trends
+NCD Risk Factor Collaboration (NCD-RisC). (2016). Trends in adult body-mass index in 200 countries from 1975 to 2014: A pooled analysis of 1698 population-based measurement studies with 19.2 million participants. The Lancet, 387(10026), 1377–1396.
+https://doi.org/10.1016/S0140-6736(16)30054-X
+Evidence extraction: Choose two countries and record the same BMI measure at two dates, including uncertainty and axis units.
+Transfer exercise (hypothetical): Hypothetical means rise from 23 to 25 and 27 to 28. Compare changes.
+Validity check: Check age standardization and comparability of measurements.
+Report design, actual estimate and uncertainty, interpretation, limitation; cite page/table. Mark unavailable evidence.
+
+CHAPTER 4: US obesity trends
+Flegal, K. M., Kruszon-Moran, D., Carroll, M. D., Fryar, C. D., & Ogden, C. L. (2016). Trends in obesity among adults in the United States, 2005 to 2014. JAMA, 315(21), 2284–2291.
+https://doi.org/10.1001/jama.2016.6458
+Evidence extraction: Distinguish prevalence, mean BMI and distribution tails; locate subgroup estimates.
+Transfer exercise (hypothetical): For hypothetical BMI values 20,22,24,26,38, compute mean and median.
+Validity check: Survey weights and changing population composition matter.
+Report design, actual estimate and uncertainty, interpretation, limitation; cite page/table. Mark unavailable evidence.
+
+CHAPTER 5: Rapid antigen tests
+Schuit, E., Veldhuijzen, I. K., Venekamp, R. P., et al. (2021). Diagnostic accuracy of rapid antigen tests in asymptomatic and presymptomatic close contacts of individuals with confirmed SARS-CoV-2 infection: Cross-sectional study. BMJ, 374, n1676.
+https://doi.org/10.1136/bmj.n1676
+Evidence extraction: Extract a diagnostic 2×2 table or reconstruct it only if denominators permit.
+Transfer exercise (hypothetical): Hypothetical counts: TP=80, FN=20, FP=90, TN=810. Compute sensitivity, specificity and PPV.
+Validity check: Reference standard errors and spectrum of patients can change accuracy.
+Report design, actual estimate and uncertainty, interpretation, limitation; cite page/table. Mark unavailable evidence.
+
+CHAPTER 6: WHO growth standards
+WHO Multicentre Growth Reference Study Group. (2006). WHO Child Growth Standards based on length/height, weight and age. Acta Paediatrica, 95(S450), 76–85.
+https://doi.org/10.1111/j.1651-2227.2006.tb02378.x
+Evidence extraction: Identify the reference population, age and sex stratification, and how standardized scores are constructed.
+Transfer exercise (hypothetical): For a hypothetical normal reference with mean 100 and SD 5, standardize 90.
+Validity check: Do not equate a reference percentile with a diagnosis.
+Report design, actual estimate and uncertainty, interpretation, limitation; cite page/table. Mark unavailable evidence.
+
+CHAPTER 7: NHANES obesity
+Hales, C. M., Fryar, C. D., Carroll, M. D., Freedman, D. S., Aoki, Y., & Ogden, C. L. (2018). Differences in obesity prevalence by demographic characteristics and urbanization level among adults in the United States, 2013–2016. JAMA, 319(23), 2419–2429.
+https://doi.org/10.1001/jama.2018.7270
+Evidence extraction: Locate strata, clusters, weights and variance estimation methods.
+Transfer exercise (hypothetical): Two hypothetical observations have outcomes 0 and 1 and weights 1 and 3. Compare weighted and unweighted means.
+Validity check: Ordinary independent-sample formulas may be inappropriate for complex surveys.
+Report design, actual estimate and uncertainty, interpretation, limitation; cite page/table. Mark unavailable evidence.
+
+CHAPTER 8: Vaccine efficacy
+Polack, F. P., Thomas, S. J., Kitchin, N., et al. (2020). Safety and efficacy of the BNT162b2 mRNA Covid-19 vaccine. New England Journal of Medicine, 383(27), 2603–2615.
+https://doi.org/10.1056/NEJMoa2034577
+Evidence extraction: Locate the efficacy definition and identify whether the reported interval is Bayesian or frequentist.
+Transfer exercise (hypothetical): Hypothetical risks 1% and 4%: calculate relative efficacy and absolute risk reduction.
+Validity check: Check follow-up, endpoint definition and interval method; do not relabel a credible interval as confidence interval.
+Report design, actual estimate and uncertainty, interpretation, limitation; cite page/table. Mark unavailable evidence.
+
+CHAPTER 9: SPRINT
+SPRINT Research Group. (2015). A randomized trial of intensive versus standard blood-pressure control. New England Journal of Medicine, 373(22), 2103–2116.
+https://doi.org/10.1056/NEJMoa1511939
+Evidence extraction: Record primary endpoint, effect estimate, uncertainty and adverse outcomes.
+Transfer exercise (hypothetical): Hypothetical p=0.01 with risk reduction 0.2 percentage points: what else is needed?
+Validity check: Check prespecification, stopping rules and multiplicity.
+Report design, actual estimate and uncertainty, interpretation, limitation; cite page/table. Mark unavailable evidence.
+
+CHAPTER 10: Doodling
+Andrade, J. (2010). What does doodling do? Applied Cognitive Psychology, 24(1), 100–106.
+https://doi.org/10.1002/acp.1561
+Evidence extraction: Identify group allocation, response scale and whether observations are paired.
+Transfer exercise (hypothetical): Hypothetical independent groups: means 12 and 10, SDs 4 and 3, n=25 each. Compute Welch standard error.
+Validity check: Check independence, distribution and unequal variances.
+Report design, actual estimate and uncertainty, interpretation, limitation; cite page/table. Mark unavailable evidence.
+
+CHAPTER 11: Face recognition
+Rodríguez, J., Bortfeld, H., Rudomín, I., Hernández, B., & Gutiérrez-Osuna, R. (2009). The reverse-caricature effect revisited: Familiarization with frontal facial caricatures improves veridical face recognition. Applied Cognitive Psychology, 23(5), 733–742.
+https://doi.org/10.1002/acp.1539
+Evidence extraction: List experimental conditions and determine whether repeated measurements require a repeated-measures analysis.
+Transfer exercise (hypothetical): Hypothetical omnibus p=0.02 for three groups: can you identify the differing pair?
+Validity check: Check within-person dependence and outcome scale.
+Report design, actual estimate and uncertainty, interpretation, limitation; cite page/table. Mark unavailable evidence.
+
+CHAPTER 12: Reaching adaptation
+Huang, J., Hegele, M., & Billino, J. (2018). Motivational modulation of age-related effects on reaching adaptation. Frontiers in Psychology, 9, 2285.
+https://doi.org/10.3389/fpsyg.2018.02285
+Evidence extraction: Identify factors, levels and the interaction contrast; inspect an interaction figure if available.
+Transfer exercise (hypothetical): Hypothetical means for young/old under control: 10/8; under feedback: 14/9. Compute difference in differences.
+Validity check: Check whether factors are between- or within-subject and whether uncertainty supports interaction.
+Report design, actual estimate and uncertainty, interpretation, limitation; cite page/table. Mark unavailable evidence.
+
+CHAPTER 13: Smoking cessation
+Hajek, P., Phillips-Waller, A., Przulj, D., et al. (2019). A randomized trial of e-cigarettes versus nicotine-replacement therapy. New England Journal of Medicine, 380(7), 629–637.
+https://doi.org/10.1056/NEJMoa1808779
+Evidence extraction: Extract event counts, denominators and handling of missing follow-up.
+Transfer exercise (hypothetical): Hypothetical cessation counts 40/200 versus 20/200: compute risk ratio and difference.
+Validity check: Check intention-to-treat and outcome verification.
+Report design, actual estimate and uncertainty, interpretation, limitation; cite page/table. Mark unavailable evidence.
+
+CHAPTER 14: Cultural orientation
+Tang, H., Cai, W., Wang, H., Zhang, Q., Qian, L., Shell, D. F., Newman, I. M., & Yin, P. (2013). The association between cultural orientation and drinking behaviors among university students in Wuhan, China. PLOS ONE, 8(1), e54796.
+https://doi.org/10.1371/journal.pone.0054796
+Evidence extraction: Locate a categorical cross-tabulation; distinguish crude association from adjusted models.
+Transfer exercise (hypothetical): Hypothetical 2×2 counts 30,70,20,80: compute expected first cell under independence.
+Validity check: Check expected counts, clustering and confounding.
+Report design, actual estimate and uncertainty, interpretation, limitation; cite page/table. Mark unavailable evidence.
+
+CHAPTER 15: Sleep and academic performance
+Zhang, X., Dimitriou, D., & Halstead, E. J. (2021). Sleep, anxiety, and academic performance: A study of adolescents from public high schools in China. Frontiers in Psychology, 12, 678839.
+https://doi.org/10.3389/fpsyg.2021.678839
+Evidence extraction: Identify predictor, outcome, scale and reported association; distinguish correlation from fitted slope.
+Transfer exercise (hypothetical): Hypothetical slope −2 points per additional hour of a predictor: interpret it.
+Validity check: Check nonlinearity, reverse causation and omitted variables.
+Report design, actual estimate and uncertainty, interpretation, limitation; cite page/table. Mark unavailable evidence.
+
+CHAPTER 16: Depression predictors
+Nima, A. A., Rosenberg, P., Archer, T., & Garcia, D. (2013). Anxiety, affect, self-esteem, and stress: Mediation and moderation effects on depression. PLOS ONE, 8(9), e73265.
+https://doi.org/10.1371/journal.pone.0073265
+Evidence extraction: Map the outcome, predictors, mediators and moderators; identify the model actually used.
+Transfer exercise (hypothetical): Hypothetical crude slope 3 and adjusted slope 1: does this prove confounding?
+Validity check: Check temporal ordering and assumptions before causal interpretation.
+Report design, actual estimate and uncertainty, interpretation, limitation; cite page/table. Mark unavailable evidence.
+
+CHAPTER 17: Adverse childhood experiences
+Felitti, V. J., Anda, R. F., Nordenberg, D., Williamson, D. F., Spitz, A. M., Edwards, V., Koss, M. P., & Marks, J. S. (1998). Relationship of childhood abuse and household dysfunction to many of the leading causes of death in adults: The Adverse Childhood Experiences (ACE) Study. American Journal of Preventive Medicine, 14(4), 245–258.
+https://doi.org/10.1016/S0749-3797(98)00017-8
+Evidence extraction: Identify binary outcomes, reference categories and adjustment variables.
+Transfer exercise (hypothetical): Hypothetical odds ratio 2 with baseline probability 0.20: compute comparison probability.
+Validity check: Check retrospective measurement, selection and outcome prevalence.
+Report design, actual estimate and uncertainty, interpretation, limitation; cite page/table. Mark unavailable evidence.
+
+CHAPTER 18: Mindfulness and Alzheimer’s
+Quintana-Hernández, D. J., Rojas-Hernández, J., Santana-del Pino, A., et al. (2023). Mindfulness prevents depression and psychopathology in elderly people with mild to moderate Alzheimer’s disease: A randomized clinical trial. Journal of Alzheimer’s Disease, 91(1), 471–481.
+https://doi.org/10.3233/JAD-220889
+Evidence extraction: Identify outcome scale, repeated observations and actual test used; explain whether a rank test would be suitable.
+Transfer exercise (hypothetical): Hypothetical groups have equal medians but different spreads. Can a rank test detect distribution differences?
+Validity check: Check dependence and distribution shape; do not assume the article used a particular rank test.
+Report design, actual estimate and uncertainty, interpretation, limitation; cite page/table. Mark unavailable evidence.
+
+CHAPTER 19: Lung cancer treatment
+Reck, M., Rodríguez-Abreu, D., Robinson, A. G., et al. (2016). Pembrolizumab versus chemotherapy for PD-L1-positive non-small-cell lung cancer. New England Journal of Medicine, 375(19), 1823–1833.
+https://doi.org/10.1056/NEJMoa1606774
+Evidence extraction: Identify time origin, endpoint, censoring and risk sets; read one survival estimate with its interval.
+Transfer exercise (hypothetical): Hypothetical risk set 20 with 2 events, followed by risk set 15 with 3 events: compute Kaplan–Meier survival.
+Validity check: Check informative censoring and proportional hazards before interpreting a hazard ratio.
+Report design, actual estimate and uncertainty, interpretation, limitation; cite page/table. Mark unavailable evidence.
+
+CHAPTER 20: REMAP-CAP
+Angus, D. C., Derde, L., Al-Beidh, F., et al. (2020). Effect of hydrocortisone on mortality and organ support in patients with severe COVID-19: The REMAP-CAP COVID-19 corticosteroid domain randomized clinical trial. JAMA, 324(13), 1317–1329.
+https://doi.org/10.1001/jama.2020.17022
+Evidence extraction: Locate the Bayesian model, prior, posterior estimand and decision threshold.
+Transfer exercise (hypothetical): Hypothetical prior odds 1:2 and Bayes factor 6 in favor of benefit: compute posterior probability.
+Validity check: Check prior sensitivity, adaptive stopping and model assumptions.
+Report design, actual estimate and uncertainty, interpretation, limitation; cite page/table. Mark unavailable evidence.

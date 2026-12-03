@@ -1,0 +1,39 @@
+1. Diagnostic evidence
+False positives arise from the disease-free population. Higher prevalence increases the proportion of true positives.
+R: p*s/(p*s+(1-p)*(1-c)). Excel: =A2*B2/(A2*B2+(1-A2)*(1-C2)), with proportions in A2:C2.
+
+2. Prior, likelihood and posterior
+The prior. The normalized likelihood is shown only for shape comparison; it is not automatically a posterior.
+R: dbeta(p,a,b); dbeta(p,k+1,21-k); dbeta(p,a+k,b+20-k). Excel: BETA.DIST(p,a,b,FALSE).
+
+3. Beta-binomial updating
+Beta(17,7); posterior mean 17/24.
+R: a2 <- a+k; b2 <- b+20-k; a2/(a2+b2). Excel: =(A2+C2)/(A2+B2+20).
+
+4. Sequential learning
+No, under a common fixed probability and independent trials, only total successes and failures matter.
+R: dbeta(p,2+k1+k2,22-k1-k2). Excel: BETA.DIST(p,2+k1+k2,22-k1-k2,FALSE).
+
+5. Prior sensitivity
+When data are limited relative to prior concentration. Report sensitivity rather than selecting a prior to obtain a desired conclusion.
+R: dbeta(p,c/2+k,c/2+20-k). Excel: BETA.DIST(p,c/2+k,c/2+20-k,FALSE).
+
+6. Credible versus confidence intervals
+A credible interval has posterior probability 0.95 under the model; a confidence procedure has repeated-sampling coverage, approximately 95% for Wilson.
+R: qbeta(c(.025,.975),a+k,b+20-k). Excel: BETA.INV(0.025,a+k,b+20-k) and BETA.INV(0.975,a+k,b+20-k).
+
+7. Bayes factors
+Yes. Posterior odds equal Bayes factor times prior odds.
+R: bf10 <- exp(lbeta(k+1,21-k)+20*log(2)); odds <- bf10*pi1/(1-pi1). Excel: =2^20/(21*COMBIN(20,k)).
+
+8. Bayesian t-test: normal-model foundation
+The posterior mean shrinks toward zero. The actual Bayesian t-test also models unknown variance and uses a different prior.
+R: v <- 1/(1/se^2+1/tau^2); m <- v*d/se^2; qnorm(c(.025,.975),m,sqrt(v)). JASP: T-Tests → Bayesian Independent Samples T-Test; use a continuous outcome and two groups, inspect BF10 and prior sensitivity. Menu names may vary.
+
+9. Treatment effectiveness
+No. Compare the full posterior distributions; posterior probability of superiority is conditional on the model and priors.
+R: mean(rbeta(100000,1+kt,21-kt)>rbeta(100000,1+kc,21-kc)); set.seed(20) for reproducibility.
+
+10. Bayesian decisions in healthcare
+Their losses may differ. This simplified educational model is not a clinical recommendation.
+R: c(act=(1-p)*Lfp, wait=p*Lfn). Excel: =(1-A2)*B2 and =A2*C2.

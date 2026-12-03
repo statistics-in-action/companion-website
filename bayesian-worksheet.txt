@@ -1,0 +1,39 @@
+1. Diagnostic evidence
+Bayes’ theorem reverses a conditional probability. Use a hypothetical screening population.
+Why does a positive result become more convincing as prevalence rises?
+
+2. Prior, likelihood and posterior
+For a binomial count, a Beta(a,b) prior combines with a likelihood proportional to p^k(1-p)^(n-k).
+Which curve represents information before observing data?
+
+3. Beta-binomial updating
+A conjugate beta prior yields a beta posterior after independent Bernoulli observations.
+Find the posterior parameters for 15 successes and Beta(2,2).
+
+4. Sequential learning
+Observe two batches of ten trials, updating the posterior after each batch.
+Does reversing the batches change the final posterior?
+
+5. Prior sensitivity
+Compare a uniform prior with a skeptical prior centered at 0.5.
+When does the skeptical prior matter most?
+
+6. Credible versus confidence intervals
+Compare a central posterior credible interval with a Wilson confidence interval for a binomial proportion.
+Why are these intervals not interpreted identically?
+
+7. Bayes factors
+Compare H0: p=0.5 with H1: p uniformly distributed on [0,1].
+Can the same Bayes factor produce different posterior model probabilities?
+
+8. Bayesian t-test: normal-model foundation
+Explore a normal likelihood for a mean difference with known standard error and a normal prior. This is a foundation for, not a numerical implementation of, the JASP Bayesian t-test.
+What happens when the prior becomes more concentrated around zero?
+
+9. Treatment effectiveness
+Compare independent beta posteriors for two hypothetical treatment arms of 20 patients each.
+Does a larger posterior mean guarantee treatment superiority?
+
+10. Bayesian decisions in healthcare
+A hypothetical decision incurs a false-positive loss or a false-negative loss. Choose the action with lower posterior expected loss.
+Why can two decision makers choose different actions with the same posterior?

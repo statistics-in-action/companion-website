@@ -1,0 +1,4 @@
+Diabetes progression — 442 observations. Source: https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_diabetes.html
+Original study: Efron et al. (2004), Least Angle Regression. https://web.stanford.edu/~hastie/Papers/LARS/LeastAngle_2002.pdf
+The CSV is not redistributed here because separate permission has not been established. Obtain data locally, subject to applicable terms. Install pandas and scikit-learn, then run obtain-data.py diabetes. Output: diabetes.csv (unscaled features, source-coded sex 1/2, progression outcome).
+Script: obtain-data.py (download from the Real Data page).

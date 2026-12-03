@@ -79,3 +79,28 @@ Public access to this repository does not constitute an open-source license or g
 ## Project Status
 
 Development preview — scholarly review and quality assurance in progress. Official website deployment is pending.
+
+## Phase 2A expansion
+
+20 additional guided browser investigations (51 activities including the original 31). Open Interactive Lab → Expanded statistical laboratory. No dependencies or deployment changes. All new examples are hypothetical or theoretical. Instructor explanations are publicly visible.
+
+Phase 2G: expanded research.html; see PHASE-2G.md.
+
+## Phase 2H
+Open projects.html for applied projects. Instructor solutions are supplied separately and should not be uploaded publicly.
+
+## Phase 2I review candidate
+See PHASE-2I.md and DEPLOYMENT.md. Local review only until publication and dataset permissions are confirmed.
+
+Phase 3A.3: see PHASE-3A-NUMERICAL.md for scoped numerical audit and remaining checks.
+
+Phase 3A.4: see PHASE-3A-SPECIALIZED.md for specialized laboratory numerical audit.
+
+Phase 3A.5: see PHASE-3A-SOFTWARE.md for software review and remaining native execution checks.
+
+## Scholarly validation
+See [consolidated report](PHASE-3A-CONSOLIDATED.md) for recorded evidence and remaining release gates. Local review only.
+
+- [Phase 3B.6 accessibility review](PHASE-3B-ACCESSIBILITY.md)
+
+Final design review: [PHASE-3B-FINAL.md](PHASE-3B-FINAL.md). Review edition only.

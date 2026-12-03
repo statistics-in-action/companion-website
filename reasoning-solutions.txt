@@ -1,0 +1,502 @@
+STATISTICS IN ACTION — MODEL EXPLANATIONS
+Public self-checks
+
+01.1 — Think Like a Statistician
+A clinic records three visits for each patient.
+What is the unit of observation?
+Model explanation: A visit is the row-level unit; patient-level analyses must account for repeated visits.
+
+01.2 — Common Statistical Misconceptions
+A survey of 2,000 volunteers is called representative.
+Does size guarantee representativeness?
+Model explanation: No. Selection bias can persist regardless of sample size.
+
+01.3 — Beyond the Numbers
+Two wards have average stays of 4 and 5 days.
+What else matters?
+Model explanation: Spread, case mix, sample sizes and uncertainty determine how informative the difference is.
+
+01.4 — When Assumptions Fail
+A stress scale is translated without validation.
+What assumption is threatened?
+Model explanation: Measurement validity and comparability across languages; validate before comparing scores.
+
+01.5 — Report It Professionally
+A convenience sample of 80 students averages 7 hours of sleep.
+Write a defensible conclusion.
+Model explanation: The 80 respondents reported a mean of 7 hours; generalization to all students is uncertain.
+
+02.1 — Think Like a Statistician
+A trial randomly assigns treatment but recruits volunteers.
+Which inference is strengthened?
+Model explanation: Random assignment supports causal comparison within the trial; volunteer recruitment limits generalizability.
+
+02.2 — Common Statistical Misconceptions
+A cross-sectional study links exercise to lower stress.
+Does this prove exercise reduces stress?
+Model explanation: No. Reverse causation and confounding remain plausible.
+
+02.3 — Beyond the Numbers
+A survey response rate is 25%.
+What would you investigate?
+Model explanation: Differences between respondents and nonrespondents, recruitment and weighting; response rate alone does not quantify bias.
+
+02.4 — When Assumptions Fail
+Patients choose their own treatment.
+What threatens causal interpretation?
+Model explanation: Confounding by indication and other baseline differences; adjustment cannot guarantee removal of unmeasured confounding.
+
+02.5 — Report It Professionally
+A cohort finds an association between shift work and fatigue.
+Report it.
+Model explanation: Shift work was associated with fatigue in this cohort; the observational design does not establish causation.
+
+03.1 — Think Like a Statistician
+A histogram uses bins of unequal width.
+What should bar height represent?
+Model explanation: Frequency density so that area, not height, represents frequency.
+
+03.2 — Common Statistical Misconceptions
+A bar chart starts at 95 for rates of 96 and 98%.
+What is misleading?
+Model explanation: The truncated baseline exaggerates relative bar lengths; show zero or use a clearly labeled dot plot.
+
+03.3 — Beyond the Numbers
+Two groups have identical medians but different box widths along the value axis.
+What does this suggest?
+Model explanation: Different interquartile ranges; compare distributions and sample sizes, not just centers.
+
+03.4 — When Assumptions Fail
+A histogram combines adults and children.
+Why might two peaks appear?
+Model explanation: Mixture of populations; stratify by age before assuming one distribution.
+
+03.5 — Report It Professionally
+A scatterplot shows a curved relationship.
+Describe it.
+Model explanation: The variables show a nonlinear association; a straight-line summary alone may obscure the pattern.
+
+04.1 — Think Like a Statistician
+Five stays are 2, 2, 3, 3, 20 days.
+Which center is typical?
+Model explanation: Median 3 is resistant to the long stay; mean 6 reflects total bed-day burden.
+
+04.2 — Common Statistical Misconceptions
+Two groups have the same mean.
+Must their standard deviations agree?
+Model explanation: No. Center and variability describe different features.
+
+04.3 — Beyond the Numbers
+A score has SD 8 points.
+What does this convey?
+Model explanation: Typical dispersion around the mean on the original scale, not uncertainty of the mean.
+
+04.4 — When Assumptions Fail
+A value of 200 is recorded for age.
+Should it be deleted automatically?
+Model explanation: No. Check units and source records; document corrections or exclusions.
+
+04.5 — Report It Professionally
+A skewed cost distribution has median 100 and IQR 60–180 dollars.
+Report it.
+Model explanation: Median cost was $100, with middle half between $60 and $180; clarify sample and units.
+
+05.1 — Think Like a Statistician
+A test has sensitivity 90%, specificity 90%, prevalence 1%.
+Find positive predictive value.
+Model explanation: In 10,000 people expect 90 true positives and 990 false positives; PPV is 90/1080 = 8.33%.
+
+05.2 — Common Statistical Misconceptions
+Two independent events each have probability 0.2.
+Is their joint probability 0.4?
+Model explanation: No. Multiply for intersection: 0.04.
+
+05.3 — Beyond the Numbers
+A rare adverse event occurs with probability 0.001 per independent patient.
+What is the chance of at least one among 1000?
+Model explanation: 1−0.999^1000, about 63.2%; rare individual risk can accumulate.
+
+05.4 — When Assumptions Fail
+Infections cluster within households.
+Is a binomial model automatically suitable?
+Model explanation: No. Independence may fail; use a clustered model or acknowledge dependence.
+
+05.5 — Report It Professionally
+A test misses 5% of diseased patients.
+Report the probability correctly.
+Model explanation: P(negative given disease)=0.05; this is not P(disease given negative).
+
+06.1 — Think Like a Statistician
+A normal score has mean 70 and SD 10.
+Interpret a score of 85.
+Model explanation: It is 1.5 standard deviations above the mean.
+
+06.2 — Common Statistical Misconceptions
+A distribution has mean equal to median.
+Must it be normal?
+Model explanation: No. Symmetry or equal centers alone do not imply normality.
+
+06.3 — Beyond the Numbers
+A normal model predicts 2.5% above a threshold.
+What does that mean?
+Model explanation: Approximately 2.5% under the assumed model; actual tail risk may differ.
+
+06.4 — When Assumptions Fail
+A Q–Q plot bends sharply in both tails.
+What should you check?
+Model explanation: Tail departures, outliers and model suitability; inspect context and sample size.
+
+06.5 — Report It Professionally
+A normal model has mean 100 and SD 15.
+Report the empirical rule.
+Model explanation: Under approximate normality about 95% of individual values lie between 70 and 130.
+
+07.1 — Think Like a Statistician
+Independent samples of size 25 come from a population with SD 10.
+What is the standard error of the mean?
+Model explanation: 10/sqrt(25)=2, describing variation across sample means.
+
+07.2 — Common Statistical Misconceptions
+The central limit theorem is invoked for raw data.
+Does it make raw observations normal?
+Model explanation: No. It concerns the sampling distribution of a suitably standardized mean under conditions.
+
+07.3 — Beyond the Numbers
+Sample size increases from 25 to 100.
+How does standard error change?
+Model explanation: It halves, assuming independent observations and unchanged variance.
+
+07.4 — When Assumptions Fail
+A sample contains repeated measures from each patient.
+Can you bootstrap individual rows independently?
+Model explanation: Not generally; resample independent patient clusters or use a design-appropriate method.
+
+07.5 — Report It Professionally
+A simulation produces a bell-shaped distribution of means.
+Report what it demonstrates.
+Model explanation: Repeated sample means are approximately normal under the simulated design; it does not establish normality of individual observations.
+
+08.1 — Think Like a Statistician
+A 95% confidence interval is [2,6].
+Explain 95% confidence.
+Model explanation: The procedure captures the fixed parameter in about 95% of repeated samples under its assumptions.
+
+08.2 — Common Statistical Misconceptions
+A student says 95% of individuals lie in the mean CI.
+Correct the claim.
+Model explanation: A mean CI estimates the population mean; individual values require a different interval.
+
+08.3 — Beyond the Numbers
+Two studies estimate the same effect with widths 2 and 10.
+Which is more precise?
+Model explanation: The narrower interval, assuming comparable confidence levels and valid methods.
+
+08.4 — When Assumptions Fail
+A mean CI uses independent sampling but observations are clustered.
+What can go wrong?
+Model explanation: Standard errors may be underestimated; account for clustering.
+
+08.5 — Report It Professionally
+A mean difference CI is [−1,4] points.
+Report it.
+Model explanation: The estimate is compatible with effects from a 1-point decrease to a 4-point increase at the stated confidence level; direction remains uncertain.
+
+09.1 — Think Like a Statistician
+A test returns p=0.03.
+What is the p-value?
+Model explanation: Under the null and model assumptions, probability of a statistic at least as extreme as observed in the specified test.
+
+09.2 — Common Statistical Misconceptions
+A student says p=0.03 means a 3% chance the null is true.
+Correct it.
+Model explanation: The p-value conditions on the null; it is not a posterior probability of the null.
+
+09.3 — Beyond the Numbers
+A large study finds a tiny difference with p<0.001.
+What should be reported?
+Model explanation: Effect estimate, interval and practical relevance; statistical significance alone is insufficient.
+
+09.4 — When Assumptions Fail
+Twenty outcomes are tested without adjustment.
+What is the concern?
+Model explanation: Multiplicity increases the chance of false positives; predefine outcomes or adjust appropriately.
+
+09.5 — Report It Professionally
+A test yields p=0.21 at alpha 0.05.
+Report it.
+Model explanation: Fail to reject the null; the data do not provide sufficient evidence against it, not proof of equality.
+
+10.1 — Think Like a Statistician
+The same patients are measured before and after treatment.
+Which t-test fits?
+Model explanation: Paired t-test on within-person differences, assuming independent pairs and suitable difference distribution.
+
+10.2 — Common Statistical Misconceptions
+Unequal group variances are observed.
+Must pooled t-test be used?
+Model explanation: No. Welch's t-test accommodates unequal variances for independent groups.
+
+10.3 — Beyond the Numbers
+A mean difference is 2 points and pooled SD is 10.
+Interpret Cohen's d.
+Model explanation: d=0.2, a difference of one fifth of a pooled SD; clinical importance depends on context.
+
+10.4 — When Assumptions Fail
+Paired differences include a severe outlier.
+What should you do?
+Model explanation: Verify the value, inspect differences and consider robust or sensitivity analyses.
+
+10.5 — Report It Professionally
+Welch test gives difference 3, CI [1,5], p=0.004.
+Report it.
+Model explanation: Group A averaged 3 points higher than B (95% CI 1–5; Welch p=0.004), assuming the stated comparison direction.
+
+11.1 — Think Like a Statistician
+Three treatment groups are compared.
+What does the omnibus F test assess?
+Model explanation: Whether all population means are equal versus at least one difference.
+
+11.2 — Common Statistical Misconceptions
+ANOVA p=0.01.
+Does every pair differ?
+Model explanation: No. Follow-up contrasts or adjusted pairwise comparisons are needed.
+
+11.3 — Beyond the Numbers
+ANOVA explains 4% of sample variability.
+Interpret it.
+Model explanation: The sample eta-squared is 0.04; importance depends on context and uncertainty.
+
+11.4 — When Assumptions Fail
+Groups have unequal variances and sizes.
+What alternative is useful?
+Model explanation: Welch ANOVA for independent groups; choose suitable follow-up comparisons.
+
+11.5 — Report It Professionally
+ANOVA gives F(2,57)=4.2, p=0.020.
+Report it.
+Model explanation: Evidence of a difference among group means, F(2,57)=4.2, p=0.020; identify contrasts before claiming specific differences.
+
+12.1 — Think Like a Statistician
+Treatment effects differ by site.
+What term captures this?
+Model explanation: Treatment-by-site interaction.
+
+12.2 — Common Statistical Misconceptions
+An interaction is significant.
+Can main effects alone summarize the findings?
+Model explanation: Not generally; examine conditional effects and uncertainty.
+
+12.3 — Beyond the Numbers
+Treatment improves scores by 2 at site A and 8 at site B.
+What is the interaction contrast?
+Model explanation: The difference in treatment effects is 6 points, with direction defined as B minus A.
+
+12.4 — When Assumptions Fail
+Some treatment-by-site cells have no observations.
+What is the problem?
+Model explanation: Some contrasts may be nonestimable; inspect design and model identifiability.
+
+12.5 — Report It Professionally
+An interaction plot shows diverging lines.
+Report cautiously.
+Model explanation: The sample treatment differences vary by site; quantify the interaction and its uncertainty before inferring population differences.
+
+13.1 — Think Like a Statistician
+Thirty of 100 participants experience an event.
+Estimate risk.
+Model explanation: Sample proportion is 0.30; population uncertainty depends on design.
+
+13.2 — Common Statistical Misconceptions
+A risk ratio of 2 is reported.
+Does risk increase by 2 percentage points?
+Model explanation: No. Risk doubles; absolute change depends on baseline risk.
+
+13.3 — Beyond the Numbers
+Risks are 2% and 1%.
+Compare relative and absolute effects.
+Model explanation: Risk ratio 2; risk difference 1 percentage point.
+
+13.4 — When Assumptions Fail
+A sample has zero events in 10 trials.
+Is a zero-width Wald interval appropriate?
+Model explanation: No. Use Wilson or exact binomial interval under independent trials.
+
+13.5 — Report It Professionally
+A sample has 30 events among 100.
+Report estimate with Wilson interval.
+Model explanation: Estimated proportion 30% (95% Wilson CI approximately 21.9%–39.6%), assuming independent binomial sampling.
+
+14.1 — Think Like a Statistician
+A 2×2 table has row totals 40,60 and column totals 50,50.
+Find first expected count under independence.
+Model explanation: 40×50/100=20.
+
+14.2 — Common Statistical Misconceptions
+Chi-square p=0.002.
+Does it prove causality?
+Model explanation: No. It indicates evidence of association under the test assumptions.
+
+14.3 — Beyond the Numbers
+A large table has Cramér's V=0.08.
+What else should be examined?
+Model explanation: Cell patterns, residuals, sample size and substantive importance.
+
+14.4 — When Assumptions Fail
+Several expected counts are below 1.
+What should be considered?
+Model explanation: Exact or Monte Carlo methods where appropriate; avoid unjustified category merging.
+
+14.5 — Report It Professionally
+A chi-square test finds association between smoking and diagnosis.
+Report it.
+Model explanation: Smoking status and diagnosis were associated in the sample; provide test statistic, df, p-value and effect size when available, without causal claims.
+
+15.1 — Think Like a Statistician
+A regression slope is −2 points per hour.
+Interpret it.
+Model explanation: Predicted mean outcome decreases by 2 points for each additional hour within the modeled range.
+
+15.2 — Common Statistical Misconceptions
+Correlation is zero.
+Does this rule out all relationships?
+Model explanation: No. Nonlinear associations can have zero Pearson correlation.
+
+15.3 — Beyond the Numbers
+R-squared is 0.60.
+Interpret it.
+Model explanation: 60% of observed outcome variability is accounted for by the fitted linear model with intercept; not causal attribution.
+
+15.4 — When Assumptions Fail
+Residuals form a U shape.
+What is suggested?
+Model explanation: Nonlinearity or model misspecification; consider a justified nonlinear term.
+
+15.5 — Report It Professionally
+A model predicts outside observed ages.
+Report the limitation.
+Model explanation: The prediction extrapolates beyond observed ages and is not validated by the data.
+
+16.1 — Think Like a Statistician
+A coefficient adjusts for age and baseline severity.
+Interpret it.
+Model explanation: Expected outcome difference per unit predictor holding included covariates fixed, within model assumptions.
+
+16.2 — Common Statistical Misconceptions
+A predictor loses significance after adjustment.
+Does this prove it is irrelevant?
+Model explanation: No. Confounding, collinearity, precision and model specification can alter estimates.
+
+16.3 — Beyond the Numbers
+Two predictors have VIF 12.
+What is the concern?
+Model explanation: Inflated coefficient variance due to collinearity; prediction may still be adequate.
+
+16.4 — When Assumptions Fail
+A model is selected and evaluated on the same sample.
+What is threatened?
+Model explanation: Out-of-sample performance may be optimistic; use validation or resampling.
+
+16.5 — Report It Professionally
+Adjusted slope is 1.4, CI [0.2,2.6].
+Report it.
+Model explanation: Each unit increase was associated with 1.4 higher outcome units (95% CI 0.2–2.6), holding included covariates fixed.
+
+17.1 — Think Like a Statistician
+A logistic coefficient is log(2).
+Interpret it.
+Model explanation: Odds double per unit increase, holding other predictors fixed.
+
+17.2 — Common Statistical Misconceptions
+Odds ratio is 2.
+Does probability double?
+Model explanation: Not generally; if baseline probability is 0.5, doubling odds gives probability 2/3.
+
+17.3 — Beyond the Numbers
+A classifier has 95% accuracy in a sample with 95% negatives.
+Is this impressive?
+Model explanation: Not necessarily; predicting all negatives achieves 95% accuracy. Examine sensitivity, specificity and calibration.
+
+17.4 — When Assumptions Fail
+A predictor perfectly separates outcomes.
+What happens to ordinary logistic fitting?
+Model explanation: Maximum likelihood estimates may diverge; consider penalized methods and investigate data.
+
+17.5 — Report It Professionally
+Adjusted OR=1.5, CI [1.1,2.0].
+Report it.
+Model explanation: A unit increase was associated with 50% higher odds (95% CI for OR 1.1–2.0), conditional on included covariates.
+
+18.1 — Think Like a Statistician
+Two independent groups have ordinal outcomes.
+Which rank method might fit?
+Model explanation: Mann–Whitney test, with interpretation based on distributions or probabilistic ordering.
+
+18.2 — Common Statistical Misconceptions
+A nonparametric test is called assumption-free.
+Correct it.
+Model explanation: It still requires design assumptions such as independence and appropriate exchangeability.
+
+18.3 — Beyond the Numbers
+A rank test is significant.
+Does it quantify clinical benefit?
+Model explanation: No. Report an interpretable effect estimate and uncertainty alongside the test.
+
+18.4 — When Assumptions Fail
+Paired observations are analyzed with an independent rank test.
+What is wrong?
+Model explanation: Pairing is ignored; use a paired method such as signed-rank when its assumptions hold.
+
+18.5 — Report It Professionally
+A Mann–Whitney result is significant with unequal distribution shapes.
+Report it.
+Model explanation: Evidence of distributional differences or ordering; do not automatically claim a median difference.
+
+19.1 — Think Like a Statistician
+A patient is alive at last follow-up.
+How is time recorded?
+Model explanation: Right-censored at last known follow-up, not an observed death time.
+
+19.2 — Common Statistical Misconceptions
+A censored patient is treated as surviving forever.
+Correct it.
+Model explanation: Their event time is unknown beyond censoring; they contribute to the risk set until censoring.
+
+19.3 — Beyond the Numbers
+A hazard ratio is 0.7.
+Interpret it.
+Model explanation: Under proportional hazards, instantaneous event hazard is 30% lower in the comparison group, not necessarily 30% lower cumulative risk.
+
+19.4 — When Assumptions Fail
+Kaplan–Meier curves cross.
+What should be checked?
+Model explanation: Proportional hazards may fail; examine time-varying effects and alternative summaries.
+
+19.5 — Report It Professionally
+Median survival is not reached.
+Report it.
+Model explanation: Estimated survival did not fall to 50% during observed follow-up; median survival was not estimable within that period.
+
+20.1 — Think Like a Statistician
+A Beta(2,2) prior is updated with 15 successes in 20 trials.
+Find the posterior.
+Model explanation: Beta(17,7), with mean 17/24 ≈ 0.708 under the binomial model.
+
+20.2 — Common Statistical Misconceptions
+A 95% credible interval is equated with a confidence interval.
+Correct it.
+Model explanation: Credible intervals assign posterior probability conditional on prior and model; confidence intervals describe repeated-sampling coverage.
+
+20.3 — Beyond the Numbers
+BF10=5.
+Interpret it.
+Model explanation: Observed data are five times as probable under model 1's marginal likelihood as under model 0's, given specified priors.
+
+20.4 — When Assumptions Fail
+A strong prior conflicts with new observations.
+What should be investigated?
+Model explanation: Prior predictive plausibility, model fit and sensitivity to alternative justified priors.
+
+20.5 — Report It Professionally
+Posterior probability of benefit is 0.93.
+Report it.
+Model explanation: Under the specified prior, likelihood and observed data, posterior probability of benefit is 93%; disclose model and sensitivity.

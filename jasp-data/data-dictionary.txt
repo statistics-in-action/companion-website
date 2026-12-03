@@ -1,0 +1,13 @@
+Simulated teaching dataset, 80 fictional participants; no real patient records.
+ID: nominal identifier
+Group: Control or Intervention, nominal
+Site: North or South, nominal
+Age: years, scale
+Baseline, Followup: fictional symptom scores, scale
+Change: Followup minus Baseline, scale
+Sleep: hours, scale
+Stress: fictional score, scale
+Outcome: Yes/No, nominal
+Event: 1 event, 0 censored (same coding as Outcome)
+Time: fictional follow-up duration in days, scale
+No missing values. No real-world inference is warranted.

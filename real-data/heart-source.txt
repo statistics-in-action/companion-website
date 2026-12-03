@@ -1,0 +1,4 @@
+Heart transplant survival — 69 observations. Source: https://www.statsmodels.org/stable/datasets/generated/heart.html
+Miller, R. (1976). Least squares regression with censored data. Biometrika, 63(3), 449–464.
+The CSV is not redistributed here because separate permission has not been established. Obtain data locally, subject to applicable terms. Install pandas and statsmodels, then run obtain-data.py heart. Output: heart.csv (survival in days, censors=1 observed event, 0 right-censored, age at surgery).
+Script: obtain-data.py (download from the Real Data page).

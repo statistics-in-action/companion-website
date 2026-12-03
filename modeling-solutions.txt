@@ -1,0 +1,62 @@
+REGRESSION AND MODELING LABORATORY
+Hypothetical educational data
+
+1. Correlation and noise
+Study hours and a hypothetical assessment score.
+Noise can weaken correlation even when the underlying slope is unchanged.
+
+2. Least squares
+Predict a symptom score from age (scaled units).
+Least squares minimizes the sum of squared vertical residuals; fixing the intercept restricts the fit.
+
+3. Influential observations
+A distant observation is added to a clinical dataset.
+High leverage combined with a large residual can substantially change the fitted line.
+
+4. Nonlinearity
+A curved dose-response relationship is approximated by a line.
+Systematic curvature suggests the linear mean specification is inadequate.
+
+5. Heteroscedasticity
+Measurement variability increases with predictor level.
+A fan-shaped residual plot suggests nonconstant variance; consider robust inference or a justified variance model.
+
+6. Confounding
+Age and exposure are associated; both may predict an outcome.
+Adjustment can change an association; causal interpretation additionally requires design and causal assumptions.
+
+7. Simpson’s paradox
+Two hypothetical clinics have different patient mixes.
+Pooling groups with different baseline outcomes can reverse within-group associations.
+
+8. Multicollinearity
+Two clinical predictors share information.
+Collinearity inflates coefficient variance, not necessarily prediction error.
+
+9. Multiple regression
+Predict a score from two clinical measurements.
+An adjusted slope describes a conditional association under the specified model.
+
+10. Interaction effects
+Treatment response varies with baseline severity.
+An interaction makes the treatment contrast depend on the other predictor.
+
+11. Logistic probability
+A hypothetical binary outcome is modeled using a logit link.
+A constant log-odds slope gives a constant odds ratio, not a constant probability difference.
+
+12. Classification thresholds
+Use fixed illustrative risk scores and binary labels.
+Higher thresholds generally reduce sensitivity and increase specificity; choose using consequences and validation.
+
+13. ROC and AUC
+Compare scores with varying separation between outcome groups.
+AUC is the probability a randomly selected positive ranks above a negative, with half credit for ties.
+
+14. Overfitting and validation
+Fit polynomial models to fixed training observations and evaluate on a separate grid.
+Flexible models can fit noise; independent validation estimates generalization for this illustrative data-generating process.
+
+15. Calibration
+Compare predicted risks with observed event fractions in five hypothetical groups.
+No. Monotonic score transformations preserve ranking but can distort absolute risk estimates.

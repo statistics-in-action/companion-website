@@ -1,0 +1,2 @@
+# Phase 2H
+20 projects, 2 capstones, student PDF, teaching guide, Excel workbook and R starter. Separate instructor archive contains benchmarks and reference R script; do not upload it to public repository. Earlier public self-checks remain. Python benchmarks calculated from existing fictional CSV. R/JASP/Excel desktop execution not tested; JASP instructions version-dependent. No native JASP files. No deployment.

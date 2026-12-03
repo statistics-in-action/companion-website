@@ -1,3 +1,1 @@
-HTML pages: 35
-Static broken links: []
-All JavaScript files passed node --check. Chromium smoke test could not complete. Full browser, statistical, accessibility and external DOI validation pending.
+Phase 2I review candidate. See PHASE-2I.md for completed checks, limitations and release gates. Not cleared for public distribution.

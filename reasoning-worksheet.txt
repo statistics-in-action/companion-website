@@ -1,0 +1,402 @@
+STATISTICS IN ACTION — STUDENT REASONING WORKSHEET
+Hypothetical scenarios
+
+01.1 — Think Like a Statistician
+A clinic records three visits for each patient.
+What is the unit of observation?
+
+01.2 — Common Statistical Misconceptions
+A survey of 2,000 volunteers is called representative.
+Does size guarantee representativeness?
+
+01.3 — Beyond the Numbers
+Two wards have average stays of 4 and 5 days.
+What else matters?
+
+01.4 — When Assumptions Fail
+A stress scale is translated without validation.
+What assumption is threatened?
+
+01.5 — Report It Professionally
+A convenience sample of 80 students averages 7 hours of sleep.
+Write a defensible conclusion.
+
+02.1 — Think Like a Statistician
+A trial randomly assigns treatment but recruits volunteers.
+Which inference is strengthened?
+
+02.2 — Common Statistical Misconceptions
+A cross-sectional study links exercise to lower stress.
+Does this prove exercise reduces stress?
+
+02.3 — Beyond the Numbers
+A survey response rate is 25%.
+What would you investigate?
+
+02.4 — When Assumptions Fail
+Patients choose their own treatment.
+What threatens causal interpretation?
+
+02.5 — Report It Professionally
+A cohort finds an association between shift work and fatigue.
+Report it.
+
+03.1 — Think Like a Statistician
+A histogram uses bins of unequal width.
+What should bar height represent?
+
+03.2 — Common Statistical Misconceptions
+A bar chart starts at 95 for rates of 96 and 98%.
+What is misleading?
+
+03.3 — Beyond the Numbers
+Two groups have identical medians but different box widths along the value axis.
+What does this suggest?
+
+03.4 — When Assumptions Fail
+A histogram combines adults and children.
+Why might two peaks appear?
+
+03.5 — Report It Professionally
+A scatterplot shows a curved relationship.
+Describe it.
+
+04.1 — Think Like a Statistician
+Five stays are 2, 2, 3, 3, 20 days.
+Which center is typical?
+
+04.2 — Common Statistical Misconceptions
+Two groups have the same mean.
+Must their standard deviations agree?
+
+04.3 — Beyond the Numbers
+A score has SD 8 points.
+What does this convey?
+
+04.4 — When Assumptions Fail
+A value of 200 is recorded for age.
+Should it be deleted automatically?
+
+04.5 — Report It Professionally
+A skewed cost distribution has median 100 and IQR 60–180 dollars.
+Report it.
+
+05.1 — Think Like a Statistician
+A test has sensitivity 90%, specificity 90%, prevalence 1%.
+Find positive predictive value.
+
+05.2 — Common Statistical Misconceptions
+Two independent events each have probability 0.2.
+Is their joint probability 0.4?
+
+05.3 — Beyond the Numbers
+A rare adverse event occurs with probability 0.001 per independent patient.
+What is the chance of at least one among 1000?
+
+05.4 — When Assumptions Fail
+Infections cluster within households.
+Is a binomial model automatically suitable?
+
+05.5 — Report It Professionally
+A test misses 5% of diseased patients.
+Report the probability correctly.
+
+06.1 — Think Like a Statistician
+A normal score has mean 70 and SD 10.
+Interpret a score of 85.
+
+06.2 — Common Statistical Misconceptions
+A distribution has mean equal to median.
+Must it be normal?
+
+06.3 — Beyond the Numbers
+A normal model predicts 2.5% above a threshold.
+What does that mean?
+
+06.4 — When Assumptions Fail
+A Q–Q plot bends sharply in both tails.
+What should you check?
+
+06.5 — Report It Professionally
+A normal model has mean 100 and SD 15.
+Report the empirical rule.
+
+07.1 — Think Like a Statistician
+Independent samples of size 25 come from a population with SD 10.
+What is the standard error of the mean?
+
+07.2 — Common Statistical Misconceptions
+The central limit theorem is invoked for raw data.
+Does it make raw observations normal?
+
+07.3 — Beyond the Numbers
+Sample size increases from 25 to 100.
+How does standard error change?
+
+07.4 — When Assumptions Fail
+A sample contains repeated measures from each patient.
+Can you bootstrap individual rows independently?
+
+07.5 — Report It Professionally
+A simulation produces a bell-shaped distribution of means.
+Report what it demonstrates.
+
+08.1 — Think Like a Statistician
+A 95% confidence interval is [2,6].
+Explain 95% confidence.
+
+08.2 — Common Statistical Misconceptions
+A student says 95% of individuals lie in the mean CI.
+Correct the claim.
+
+08.3 — Beyond the Numbers
+Two studies estimate the same effect with widths 2 and 10.
+Which is more precise?
+
+08.4 — When Assumptions Fail
+A mean CI uses independent sampling but observations are clustered.
+What can go wrong?
+
+08.5 — Report It Professionally
+A mean difference CI is [−1,4] points.
+Report it.
+
+09.1 — Think Like a Statistician
+A test returns p=0.03.
+What is the p-value?
+
+09.2 — Common Statistical Misconceptions
+A student says p=0.03 means a 3% chance the null is true.
+Correct it.
+
+09.3 — Beyond the Numbers
+A large study finds a tiny difference with p<0.001.
+What should be reported?
+
+09.4 — When Assumptions Fail
+Twenty outcomes are tested without adjustment.
+What is the concern?
+
+09.5 — Report It Professionally
+A test yields p=0.21 at alpha 0.05.
+Report it.
+
+10.1 — Think Like a Statistician
+The same patients are measured before and after treatment.
+Which t-test fits?
+
+10.2 — Common Statistical Misconceptions
+Unequal group variances are observed.
+Must pooled t-test be used?
+
+10.3 — Beyond the Numbers
+A mean difference is 2 points and pooled SD is 10.
+Interpret Cohen's d.
+
+10.4 — When Assumptions Fail
+Paired differences include a severe outlier.
+What should you do?
+
+10.5 — Report It Professionally
+Welch test gives difference 3, CI [1,5], p=0.004.
+Report it.
+
+11.1 — Think Like a Statistician
+Three treatment groups are compared.
+What does the omnibus F test assess?
+
+11.2 — Common Statistical Misconceptions
+ANOVA p=0.01.
+Does every pair differ?
+
+11.3 — Beyond the Numbers
+ANOVA explains 4% of sample variability.
+Interpret it.
+
+11.4 — When Assumptions Fail
+Groups have unequal variances and sizes.
+What alternative is useful?
+
+11.5 — Report It Professionally
+ANOVA gives F(2,57)=4.2, p=0.020.
+Report it.
+
+12.1 — Think Like a Statistician
+Treatment effects differ by site.
+What term captures this?
+
+12.2 — Common Statistical Misconceptions
+An interaction is significant.
+Can main effects alone summarize the findings?
+
+12.3 — Beyond the Numbers
+Treatment improves scores by 2 at site A and 8 at site B.
+What is the interaction contrast?
+
+12.4 — When Assumptions Fail
+Some treatment-by-site cells have no observations.
+What is the problem?
+
+12.5 — Report It Professionally
+An interaction plot shows diverging lines.
+Report cautiously.
+
+13.1 — Think Like a Statistician
+Thirty of 100 participants experience an event.
+Estimate risk.
+
+13.2 — Common Statistical Misconceptions
+A risk ratio of 2 is reported.
+Does risk increase by 2 percentage points?
+
+13.3 — Beyond the Numbers
+Risks are 2% and 1%.
+Compare relative and absolute effects.
+
+13.4 — When Assumptions Fail
+A sample has zero events in 10 trials.
+Is a zero-width Wald interval appropriate?
+
+13.5 — Report It Professionally
+A sample has 30 events among 100.
+Report estimate with Wilson interval.
+
+14.1 — Think Like a Statistician
+A 2×2 table has row totals 40,60 and column totals 50,50.
+Find first expected count under independence.
+
+14.2 — Common Statistical Misconceptions
+Chi-square p=0.002.
+Does it prove causality?
+
+14.3 — Beyond the Numbers
+A large table has Cramér's V=0.08.
+What else should be examined?
+
+14.4 — When Assumptions Fail
+Several expected counts are below 1.
+What should be considered?
+
+14.5 — Report It Professionally
+A chi-square test finds association between smoking and diagnosis.
+Report it.
+
+15.1 — Think Like a Statistician
+A regression slope is −2 points per hour.
+Interpret it.
+
+15.2 — Common Statistical Misconceptions
+Correlation is zero.
+Does this rule out all relationships?
+
+15.3 — Beyond the Numbers
+R-squared is 0.60.
+Interpret it.
+
+15.4 — When Assumptions Fail
+Residuals form a U shape.
+What is suggested?
+
+15.5 — Report It Professionally
+A model predicts outside observed ages.
+Report the limitation.
+
+16.1 — Think Like a Statistician
+A coefficient adjusts for age and baseline severity.
+Interpret it.
+
+16.2 — Common Statistical Misconceptions
+A predictor loses significance after adjustment.
+Does this prove it is irrelevant?
+
+16.3 — Beyond the Numbers
+Two predictors have VIF 12.
+What is the concern?
+
+16.4 — When Assumptions Fail
+A model is selected and evaluated on the same sample.
+What is threatened?
+
+16.5 — Report It Professionally
+Adjusted slope is 1.4, CI [0.2,2.6].
+Report it.
+
+17.1 — Think Like a Statistician
+A logistic coefficient is log(2).
+Interpret it.
+
+17.2 — Common Statistical Misconceptions
+Odds ratio is 2.
+Does probability double?
+
+17.3 — Beyond the Numbers
+A classifier has 95% accuracy in a sample with 95% negatives.
+Is this impressive?
+
+17.4 — When Assumptions Fail
+A predictor perfectly separates outcomes.
+What happens to ordinary logistic fitting?
+
+17.5 — Report It Professionally
+Adjusted OR=1.5, CI [1.1,2.0].
+Report it.
+
+18.1 — Think Like a Statistician
+Two independent groups have ordinal outcomes.
+Which rank method might fit?
+
+18.2 — Common Statistical Misconceptions
+A nonparametric test is called assumption-free.
+Correct it.
+
+18.3 — Beyond the Numbers
+A rank test is significant.
+Does it quantify clinical benefit?
+
+18.4 — When Assumptions Fail
+Paired observations are analyzed with an independent rank test.
+What is wrong?
+
+18.5 — Report It Professionally
+A Mann–Whitney result is significant with unequal distribution shapes.
+Report it.
+
+19.1 — Think Like a Statistician
+A patient is alive at last follow-up.
+How is time recorded?
+
+19.2 — Common Statistical Misconceptions
+A censored patient is treated as surviving forever.
+Correct it.
+
+19.3 — Beyond the Numbers
+A hazard ratio is 0.7.
+Interpret it.
+
+19.4 — When Assumptions Fail
+Kaplan–Meier curves cross.
+What should be checked?
+
+19.5 — Report It Professionally
+Median survival is not reached.
+Report it.
+
+20.1 — Think Like a Statistician
+A Beta(2,2) prior is updated with 15 successes in 20 trials.
+Find the posterior.
+
+20.2 — Common Statistical Misconceptions
+A 95% credible interval is equated with a confidence interval.
+Correct it.
+
+20.3 — Beyond the Numbers
+BF10=5.
+Interpret it.
+
+20.4 — When Assumptions Fail
+A strong prior conflicts with new observations.
+What should be investigated?
+
+20.5 — Report It Professionally
+Posterior probability of benefit is 0.93.
+Report it.

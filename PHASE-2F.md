@@ -1,0 +1,2 @@
+# Phase 2F
+15 deterministic interactive modeling investigations, worksheets and public model explanations. R connections are illustrative expressions, not standalone scripts. Validation example compares against known noise-free truth, not a real clinical test set. All data hypothetical. Node syntax check passed; browser, numerical edge-case, native software and accessibility testing pending. No deployment.

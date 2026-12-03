@@ -1,0 +1,3 @@
+# Phase 3B.5 — Software tutorial presentation
+
+Updated software.html, jasp.html, resources.html and shared CSS. Added resource download cards, four-step learning workflows, a named directory for all 20 JASP tutorials, clearer formative self-checks and responsive code panels. Replaced outdated planned-resource notices. Preserved all JavaScript byte-for-byte, existing workflows and numerical benchmarks. Local link targets on three edited pages checked; 20 JASP articles retained. Native software execution, browser rendering, keyboard and mobile interaction tests not performed in this pass. No deployment.

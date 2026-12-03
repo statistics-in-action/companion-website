@@ -1,0 +1,2 @@
+# Phase 2G
+Expanded the existing 20 Appendix C reading-room entries rather than duplicating them. Added 20 evidence-extraction tasks, hypothetical transfer exercises with worked answers, validity checks and reporting prompts. Original citations and DOI links retained; no full-text verification or open-access audit performed. PubMed search links are discovery aids, not verified full-text links. No article results reproduced. Browser testing and deployment not performed.
